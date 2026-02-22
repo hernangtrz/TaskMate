@@ -1,0 +1,30 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "taskmate-70dcc",
+          "appId": "1:333862876793:android:600c7ffc4fe465b32b06a8",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "taskmate-70dcc",
+          "configurations": {
+            "android": "1:333862876793:android:600c7ffc4fe465b32b06a8",
+            "web": "1:333862876793:web:530efab2b73c18872b06a8"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

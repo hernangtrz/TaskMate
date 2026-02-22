@@ -1,0 +1,10 @@
+# Ignorar ejecutables
+*.exe
+*.dll
+*.sh
+*.bat
+
+# Ignorar carpetas específicas
+node_modules/
+test/
+scripts/

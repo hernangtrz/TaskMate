@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "333862876793",
+    "project_id": "taskmate-70dcc",
+    "storage_bucket": "taskmate-70dcc.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333862876793:android:600c7ffc4fe465b32b06a8",
+        "android_client_info": {
+          "package_name": "com.example.taskmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBV6gNrxIeVCmFlcooRV-jB5X01x4igwEk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
